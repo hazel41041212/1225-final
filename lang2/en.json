@@ -1,0 +1,41 @@
+{
+    "title": "Products",
+    "brand": "Amusement Park",
+    "nav": {
+        "home": "Home",
+        "topup": "Top-Up",
+        "products": "Products"
+    },
+    "products": [
+        {
+            "title": "Fries",
+            "description": "Crispy golden fries, the best snack choice.",
+            "price": "Price: $40"
+        },
+        {
+            "title": "Drink",
+            "description": "Various icy drinks to keep you cool.",
+            "price": "Price: $40"
+        },
+        {
+            "title": "Combo",
+            "description": "A value combo with fries, drinks, and a delicious burger.",
+            "price": "Price: $280"
+        },
+        {
+            "title": "Keychain",
+            "description": "Exquisite and cute keychains, perfect souvenirs.",
+            "price": "Price: $130"
+        },
+        {
+            "title": "Bottle",
+            "description": "Eco-friendly and practical for daily or outdoor use.",
+            "price": "Price: $250"
+        },
+        {
+            "title": "Umbrella",
+            "description": "High-quality umbrellas with durability and stylish design.",
+            "price": "Price: $390"
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "title": "Amusement Park Home",
+    "brand": "Amusement Park",
+    "nav": {
+        "home": "Home",
+        "topup": "Top-Up",
+        "products": "Products"
+    },
+    "welcome": "Welcome to the Yunlin Amusement Park!",
+    "description": "Experience unparalleled excitement and fun!",
+    "rollercoaster1":"Thrilling Roller Coaster",
+    "rollercoaster2":"The roller coaster is one of the most iconic and thrilling attractions in the amusement park, beloved by thrill-seekers. With its high-speed runs, sharp turns, inversions, and plunges, its track design offers visitors an unparalleled rush and excitement.",
+    "carousel1":"Magical Carousel",
+    "carousel2":"The carousel is one of the most classic and enchanting attractions in the amusement park. Visitors of all ages can find endless fun here. With its circular rotating platform and stunning animal figures, it offers a joyful and relaxing riding experience.",
+    "food1":"Amusement Park Cafeteria: Where Deliciousness Meets Fun",
+    "food2":"The amusement park cafeteria offers a wide variety of food options, allowing you to enjoy delicious meals while recharging for the next adventure. Whether you're craving classic fast food or looking for healthier choices, there's something for everyone here.",
+    "souvenir1":"Amusement Park Souvenir Shop: Take Home Memories, Cherish the Good Times",
+    "souvenir2":"The amusement park souvenir shop is the perfect place to bring home your cherished memories. It offers a wide range of souvenirs, from exquisite toys and clothing to delicate accessories, each item reminding you of the joyful moments spent at the park."
+}

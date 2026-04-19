@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>遊樂園首頁</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- AOS CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <style>
+        .image-overlay {
+            position: relative;
+            text-align: center;
+            color: white;
+        }
+
+        .image-overlay img {
+            width: 100%;
+            height: auto;
+            opacity: 0.7;
+            margin-bottom: 20px;
+        }
+
+        .overlay-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 10px 20px;
+            border-radius: 10px;
+        }
+
+        .new-section img {
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- 導覽列 -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">遊樂園</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" id="nav-home" aria-current="page" href="index.html">首頁</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="nav-topup" href="topup.html">儲值</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="nav-products" href="products.html">商品介紹</a>
+                    </li>
+                </ul>
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="languageDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            語言
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="languageDropdown">
+                            <li><a class="dropdown-item" href="?lang=zh">中文</a></li>
+                            <li><a class="dropdown-item" href="?lang=en">English</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 首頁內容 -->
+    <div class="container mt-4">
+        <!-- 遊樂園圖片 -->
+        <div class="image-overlay mt-4">
+            <img src="picture/index.webp" alt="遊樂園" class="img-fluid rounded">
+            <div class="overlay-text">
+                <h2 id="welcome-text">歡迎光臨雲林遊樂園</h2>
+                <p id="description-text">探索驚險刺激的冒險之旅</p>
+            </div>
+        </div>
+
+        <!-- 左圖右文 -->
+        <div class="container mt-4 new-section" data-aos="fade-up">
+            <div class="row align-items-center">
+                <!-- 左邊圖片 -->
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <img src="picture/rollercoaster.jpg" alt="雲霄飛車" class="img-fluid rounded">
+                </div>
+                <!-- 右邊文字 -->
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <h3 id="rollercoaster1">驚險刺激的雲霄飛車</h3>
+                    <p id="rollercoaster2">雲霄飛車是遊樂園中最具代表性和刺激感的設施之一，深受驚險愛好者的喜愛。它以高速運行、急轉彎、翻轉和俯衝的軌道設計，帶給遊客無與倫比的快感和刺激感受。<br>雲霄飛車是挑戰極限、釋放壓力的絕佳選擇！趕快來體驗一次飛馳的旅程，感受心跳加速的瞬間吧！
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 右圖左文 -->
+        <div class="container mt-4 new-section" data-aos="fade-up">
+            <div class="row align-items-center">
+                <!-- 右邊圖片 -->
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <h3 id="carousel1">夢幻般的旋轉木馬</h3>
+                    <p id="carousel2">旋轉木馬是遊樂園中最具經典和夢幻感的設施之一，無論年齡大小，遊客都能在這裡找到無窮樂趣。它以圓形旋轉平台和華麗的動物造型，帶給遊客一種愉快、放鬆的乘騎體驗。<br>旋轉木馬不僅是一場輕鬆愉快的冒險，它還營造出浪漫和歡樂的氛圍，讓每一位遊客都能沉浸在美好的回憶中。快來體驗這段夢幻的旅程，感受如童話般的魔力吧！
+                    </p>
+                </div>
+                <!-- 左邊文字 -->
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <img src="picture/carousel.jpg" alt="雲霄飛車" class="img-fluid rounded">
+                </div>
+            </div>
+        </div>
+
+        <!-- 左圖右文 -->
+        <div class="container mt-4 new-section" data-aos="fade-up">
+            <div class="row align-items-center">
+                <!-- 左邊圖片 -->
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <img src="picture/food.avif" alt="雲霄飛車" class="img-fluid rounded">
+                </div>
+                <!-- 右邊文字 -->
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <h3 id="food1">遊樂園食堂：美味與樂趣並存</h3>
+                    <p id="food2">遊樂園食堂提供各式各樣的美食選擇，讓您在遊玩之餘，能夠享受美味的餐點，恢復體力，繼續您的冒險之旅。無論您是想品嚐經典的快餐，還是想享受健康的選擇，這裡都有適合您的美食。<br>從熱騰騰的漢堡、香脆的薯條，到新鮮的沙拉和水果，遊樂園食堂滿足每一位遊客的味蕾。無論您是與家人、朋友還是獨自一人，都能在這裡找到舒適的用餐環境，品味每一口美味，感受歡樂的時光。快來享受一頓豐盛的餐點，讓您的遊樂園之旅更加完美！
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 右圖左文 -->
+        <div class="container mt-4 new-section" data-aos="fade-up">
+            <div class="row align-items-center">
+                <!-- 右邊圖片 -->
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <h3 id="souvenir1">遊樂園紀念品店：帶走回憶，珍藏美好</h3>
+                    <p id="souvenir2">遊樂園的紀念品店是您將美好回憶帶回家的最佳場所。這裡擁有各式各樣的紀念品，從精美的玩具、衣物到精緻的飾品，每一樣商品都能讓您回想起在遊樂園度過的快樂時光。<br>無論您是為自己挑選一份獨特的紀念品，還是為家人和朋友帶回一份特別的禮物，這裡的商品都能讓您找到心儀的選擇。精心設計的遊樂園主題商品，將成為您珍藏的寶貴記憶。快來紀念品店選購，讓這段美好的旅程在您的生活中長久存在！
+                    </p>
+                </div>
+                <!-- 左邊文字 -->
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <img src="picture/souvenir.jfif" alt="雲霄飛車" class="img-fluid rounded">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-center py-4">
+        <div class="container">
+            <div class="social-icons">
+                <a href="#"><img src="https://img.icons8.com/ios-filled/24/000000/facebook-new.png"
+                        alt="Facebook" /></a>
+                <a href="#"><img src="https://img.icons8.com/ios-filled/24/000000/line-me.png" alt="LINE" /></a>
+                <a href="#"><img src="https://img.icons8.com/ios-filled/24/000000/instagram-new.png"
+                        alt="Instagram" /></a>
+            </div>
+            <p>&copy; 2024 雲林遊樂園 版權所有.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS JS -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            easing: 'ease-in-out',
+            once: false
+        });
+
+        const setLanguage = async (lang) => {
+            const response = await fetch(`lang/${lang}.json`);
+            const translations = await response.json();
+            document.title = translations.title;
+            document.querySelector(".navbar-brand").textContent = translations.brand;
+            document.getElementById("nav-home").textContent = translations.nav.home;
+            document.getElementById("nav-topup").textContent = translations.nav.topup;
+            document.getElementById("nav-products").textContent = translations.nav.products;
+            document.getElementById("welcome-text").textContent = translations.welcome;
+            document.getElementById("description-text").textContent = translations.description;
+            document.getElementById("rollercoaster1").textContent = translations.rollercoaster1;
+            document.getElementById("rollercoaster2").textContent = translations.rollercoaster2;
+            document.getElementById("carousel1").textContent = translations.carousel1;
+            document.getElementById("carousel2").textContent = translations.carousel2;
+            document.getElementById("food1").textContent = translations.food1;
+            document.getElementById("food2").textContent = translations.food2;
+            document.getElementById("souvenir1").textContent = translations.souvenir1;
+            document.getElementById("souvenir2").textContent = translations.souvenir2;
+        };
+
+        const urlParams = new URLSearchParams(window.location.search);
+        const lang = urlParams.get('lang') || 'zh';
+        setLanguage(lang);
+    </script>
+</body>
+
+</html>
